@@ -24,7 +24,7 @@ Even with a warm lower boundary, heat transport in the deeper layers was limited
 
 Four of the ten layers remained below freezing in both simulations, suggesting that the difference in thermal conductivity affected the temperature distribution but did not change the estimated ice fraction in this particular model.
 
-**Undergraduate Thesis:** [Modeling Non-Rotational Ocean Circulation and Heat Distribution in Icy Moons](https://dspace.mit.edu/entities/publication/09c248eb-7cff-4cf1-b69a-d261337161ff) (MIT, 2025)
+Undergraduate Thesis: [Modeling Non-Rotational Ocean Circulation and Heat Distribution in Icy Moons](https://dspace.mit.edu/entities/publication/09c248eb-7cff-4cf1-b69a-d261337161ff) (MIT, 2025)
 
 ## Data Availability
 
